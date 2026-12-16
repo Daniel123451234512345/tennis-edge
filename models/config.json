@@ -1,0 +1,72 @@
+{
+  "lr_C": 0.01,
+  "lr_features": [
+    "d_elo",
+    "d_selo",
+    "d_log_n",
+    "d_serve",
+    "d_return",
+    "d_form10",
+    "d_form20",
+    "d_m7",
+    "d_sets7",
+    "d_m14",
+    "d_sets14",
+    "d_log_days",
+    "h2h_c",
+    "d_age",
+    "d_blend_bo5",
+    "d_blend_young",
+    "d_log_days_x_age"
+  ],
+  "xgb_params": {
+    "max_depth": 3,
+    "min_child_weight": 20,
+    "learning_rate": 0.03,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0
+  },
+  "xgb_trees": 321,
+  "xgb_features": [
+    "d_elo",
+    "d_selo",
+    "d_blend",
+    "d_log_n",
+    "d_serve",
+    "d_return",
+    "d_matchup",
+    "d_form10",
+    "d_form20",
+    "d_m7",
+    "d_sets7",
+    "d_m14",
+    "d_sets14",
+    "d_log_days",
+    "h2h_c",
+    "h2h_n",
+    "d_age",
+    "A_age",
+    "B_age",
+    "round_rank",
+    "best_of",
+    "surf_Hard",
+    "surf_Clay",
+    "surf_Grass",
+    "lvl_G",
+    "lvl_M",
+    "lvl_A",
+    "lvl_F",
+    "lvl_D",
+    "lvl_O",
+    "min_n"
+  ],
+  "train_years": [
+    2010,
+    2021
+  ],
+  "val_years": [
+    2022,
+    2023
+  ]
+}
